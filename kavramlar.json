@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "terim": "IP Adresi",
+        "ingilizce": "Internet Protocol Address",
+        "hafta": 3,
+        "tanim": "Ağ üzerindeki cihazların birbirini tanımasını ve veri paketlerinin doğru adrese yönlendirilmesini sağlayan sayısal kimlik.",
+        "ornek": "Evlerdeki modemlerimizin varsayılan adresleri genellikle '192.168.1.1'dir."
+    },
+    {
+        "id": 2,
+        "terim": "URL",
+        "ingilizce": "Uniform Resource Locator",
+        "hafta": 3,
+        "tanim": "İnternetteki herhangi bir sayfanın tam web adresidir.",
+        "ornek": "Tarayıcıya yazdığımız 'https://www.youtube.com' bir URL'dir."
+    },
+    {
+        "id": 3,
+        "terim": "DNS",
+        "ingilizce": "Domain Name System",
+        "hafta": 3,
+        "tanim": "DNS bir telefon rehberi gibidir. Aklımızda tuttuğumuz site isimlerini bilgisayarın anladığı IP adreslerine çevirir.",
+        "ornek": "Diyelim ki YouTube'un IP adresi '153.251.187.221' olsun. Bunu aklımızda tutmak yerine 'youtube.com' yazarız."
+    },
+    {
+        "id": 4,
+        "terim": "Git",
+        "ingilizce": "Git",
+        "hafta": 4,
+        "tanim": "Git, dağıtık bir versiyon kontrol sistemidir. Kodda yaptığım değişiklikleri adım adım kaydedebilir, kodu bozduğumda eski haline dönebilir ve bir arkadaşımla birbirimizin kodunu etkilemeden çalışabilirim.",
+        "ornek": "Yeni bir özellik deneyeceksem 'git branch' ile ayrı bir dal açarım. Sorunsuz çalıştığından emin olunca 'git commit' ile kaydederim."
+    },
+    {
+        "id": 5,
+        "terim": "GitHub",
+        "ingilizce": "GitHub",
+        "hafta": 4,
+        "tanim": "GitHub, Git ile takip ettiğimiz projeleri bulutta sakladığımız bir web platformudur. Başkaları açık kaynak kodları inceleyebilir, ekip arkadaşlarımızla da aynı proje üzerinde ortak çalışabiliriz.",
+        "ornek": "Bilgisayarımda bitirdiğim bir projeyi 'git push' ile GitHub profilime yükleyip linkini arkadaşlarıma atarsam onlar da oradan görebilir."
+    },
+    {
+        "id": 6,
+        "terim": "HTML",
+        "ingilizce": "HyperText Markup Language",
+        "hafta": 5,
+        "tanim": "HTML bir web sitesinin iskeletidir. Ekrandaki öğelerin başlık, paragraf, buton veya resim olduğunu etiketlerle tarayıcıya aktarır.",
+        "ornek": "Sayfaya ana başlık koymak için '<h1>' etiketini, tıklanabilir bir link eklemek için '<a>' etiketini kullanırız."
+    },
+    {
+        "id": 7,
+        "terim": "CSS",
+        "ingilizce": "Cascading Style Sheets",
+        "hafta": 5,
+        "tanim": "CSS, HTML ile kurduğumuz iskeletin süslemesidir. Öğelerin rengini, yazı tipini, yazı boyutunu ve ekranda nerede duracağını bununla ayarlarız.",
+        "ornek": "Sayfadaki tüm butonları mavi yapmak istersem 'button { background-color: blue; }' yazarım."
+    },
+    {
+        "id": 8,
+        "terim": "JavaScript",
+        "ingilizce": "JavaScript",
+        "hafta": 6,
+        "tanim": "JavaScript, HTML ve CSS ile hazırladığımız statik bir web sitesine hareket ve mantık katan bir programlama dilidir. Kullanıcı bir şeye tıkladığında sitenin tepki vermesini sağlayabiliriz.",
+        "ornek": "Formda şifre boş bırakılıp 'Gönder'e basıldığında 'Şifre boş olamaz' diye bir hata mesajı çıkması."
+    },
+    {
+        "id": 9,
+        "terim": "DOM",
+        "ingilizce": "Document Object Model",
+        "hafta": 6,
+        "tanim": "DOM, tarayıcının HTML kodlarını okuyup hafızasında oluşturduğu ağaç yapısıdır. JavaScript bu ağaç üzerinden sayfadaki herhangi bir yazıyı veya rengi yakalayıp anında değiştirebilir.",
+        "ornek": "JavaScript ile document.getElementById('baslik').textContent = 'Hoş Geldin' yazarak sayfayı yenilemeden başlığı değiştirebiliriz."
+    },
+    {
+        "id": 10,
+        "terim": "Asenkron Programlama",
+        "ingilizce": "Asynchronous Programming",
+        "hafta": 7,
+        "tanim": "Asenkron programlama, sunucudan veri çekmek gibi uzun süren işler arka planda yürürken uygulamanın geri kalanının donup beklemesini engelleyen çalışma mantığıdır.",
+        "ornek": "Gönderiler sunucudan yüklenirken kullanıcının aynı anda menüleri açabilmesi veya arama kutusuna yazı yazabilmesi."
+    },
+    {
+        "id": 11,
+        "terim": "JSON",
+        "ingilizce": "JavaScript Object Notation",
+        "hafta": 7,
+        "tanim": "JSON, farklı sistemlerin birbiriyle veri alışverişi yaparken kullandığı, anahtar-değer (key-value) ikililerinden oluşan bir metin formatıdır.",
+        "ornek": "Şu an yaptığım ödevde kullandığım 'kavramlar.json' dosyası."
+    },
+    {
+        "id": 12,
+        "terim": "Fetch API",
+        "ingilizce": "Fetch API",
+        "hafta": 7,
+        "tanim": "Fetch API, JavaScript'te sayfayı yenilemeye gerek kalmadan arka planda sunucuya istek atıp veri almamızı veya sunucuya veri göndermemizi sağlayan bir araçtır.",
+        "ornek": "Hava durumu sitesinde şehir seçtiğimizde o şehrin verisinin fetch ile sunucudan istenmesi."
+    },
+    {
+        "id": 13,
+        "terim": "Framework",
+        "ingilizce": "Framework",
+        "hafta": 9,
+        "tanim": "Framework, bir projeye sıfırdan başlamak yerine hazır bir dosya düzeni ve yazılım çatısıyla başlamamızı sağlar. Ekrandaki bir değişikliği elle yapmak yerine framework'e bırakırız, o da otomatik günceller. Kütüphaneden farkı, akışı framework'ün yönetmesi ve bizim kodumuzu onun kurallarına göre yazmamızdır.",
+        "ornek": "Frontend tarafında Angular veya Vue kullanmak."
+    },
+    {
+        "id": 14,
+        "terim": "Kütüphane",
+        "ingilizce": "Library",
+        "hafta": 9,
+        "tanim": "Kütüphane, belirli bir işi sıfırdan kodlamamak için başkalarının yazdığı, projeye dahil edip kullandığımız hazır kod bloklarıdır. Framework'ten farkı kontrolün bizde olmasıdır; ihtiyacımız olduğunda onu biz çağırırız, framework'te ise framework bizim kodumuzu çağırır.",
+        "ornek": "Sayfada pasta grafiği çizmek için projeye Chart.js'i ekleyip sadece ilgili fonksiyonu çağırmak."
+    },
+    {
+        "id": 15,
+        "terim": "React",
+        "ingilizce": "React",
+        "hafta": 9,
+        "tanim": "React, arayüzleri component denen küçük parçalara bölerek yazmamızı sağlayan bir JavaScript kütüphanesidir. Tüm proje mimarisini dayatan Angular gibi tam kapsamlı framework'lerin aksine sadece ekranda görünen kısma odaklanır; sayfa yönlendirme gibi işleri dışarıdan seçtiğimiz kütüphanelere bırakır.",
+        "ornek": "E-ticaret sitesinde tek bir ürün kartı bileşeni yazıp bunu yüzlerce farklı ürün için sadece verisini değiştirerek tekrar kullanmak."
+    }
+]
