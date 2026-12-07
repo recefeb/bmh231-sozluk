@@ -180,6 +180,14 @@ footer {
     align-items: center;
 }
 
+.alt-bar p{
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 0.05rem;
+    color: var(--kagit);
+    font-family: monospace;
+}
+
 footer a{
     color: var(--sari);
     text-decoration: none;
