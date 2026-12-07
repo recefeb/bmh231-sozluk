@@ -15,6 +15,55 @@
     box-sizing: border-box;
 }
 
+.kart-ust{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.ornek{
+    background-color: var(--acik-sari);
+    border-left: 3px solid var(--kenar);
+    padding: 8px 10px;
+    border-radius: 2px;
+    display: grid;
+    gap: 4px;
+}
+
+.numara{
+    font-family: monospace;
+    color: var(--soluk);
+    font-size: 0.8rem;
+}
+
+.ingilizce{
+    color: var(--soluk);
+    font-size: 0.85rem;
+    margin: 0 0 12px 0;
+}
+
+.tanim {
+    color: var(--soluk);
+    font-size: 0.9rem;
+    margin: 0 0 14px 0;
+}
+
+.etiket{
+    font-size: 0.7rem;
+    color: var(--soluk);
+    font-family: monospace;
+    letter-spacing: 0.07em;
+}
+
+h2{
+    margin: 0 0 4px 0;
+}
+
+code{
+    font-size: 0.85rem;
+}
+
 header {
     background-color: var(--kagit);
     border: 1px solid var(--murekkep);
@@ -28,6 +77,8 @@ body {
     background-color: var(--zemin);
     font-family: system-ui, sans-serif;
     color: var(--murekkep);
+    max-width: 1000px;
+    margin: 0 auto;
     padding: 20px;
 }
 
@@ -43,6 +94,10 @@ article {
 
 .hafta {
     background-color: var(--sari);
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: 1px solid var(--kenar);
+    border-radius: 2px;
     padding: 4px 6px;
 }
 
