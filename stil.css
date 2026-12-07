@@ -15,6 +15,15 @@
     box-sizing: border-box;
 }
 
+header {
+    background-color: var(--kagit);
+    border: 1px solid var(--murekkep);
+    border-radius: 6px;
+    padding: 20px;
+    box-shadow: 3px 4px 0 var(--soluk);
+    margin-bottom: 20px;
+}
+
 body {
     background-color: var(--zemin);
     font-family: system-ui, sans-serif;
@@ -26,6 +35,7 @@ article {
     background-color: var(--kart);
     padding: 15px;
     border: 1px solid var(--kenar);
+    border-left: 4px solid var(--marj);
     margin: 0;
     border-radius: 8px;
     box-shadow: 3px 4px 0 var(--soluk);
@@ -37,6 +47,10 @@ article {
 }
 
 section {
+    background-color: var(--acik-sari);
+    padding: 12px;
+    border: 1px solid var(--soluk);
+    border-radius: 8px;
     display: flex;
     gap: 6px;
     flex-wrap: wrap;
@@ -49,20 +63,33 @@ main {
     gap: 12px;
 }
 
-button{
+footer {
+    background-color: var(--murekkep);
+    color: var(--cizgi);
+    padding: 16px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+footer a{
+    color: var(--sari);
+    text-decoration: none;
+}
+
+button {
     background-color: var(--kagit);
     border: 1px solid var(--murekkep);
     border-radius: 4px;
-    padding: 6px 10px;  
+    padding: 6px 10px;
 }
 
-button:hover{
+button:hover {
     background-color: var(--sari);
     cursor: pointer;
 }
 
-@media (max-width: 480px){
-    body{
+@media (max-width: 480px) {
+    body {
         padding: 10px;
     }
 }
