@@ -95,6 +95,13 @@ header {
 
 body {
     background-color: var(--zemin);
+    background-image: repeating-linear-gradient(
+        to bottom,
+        transparent,
+        transparent 31px,
+        var(--cizgi) 31px,
+        var(--cizgi) 32px
+    );
     font-family: system-ui, sans-serif;
     color: var(--murekkep);
     max-width: 1000px;
