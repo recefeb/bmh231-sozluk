@@ -128,14 +128,35 @@ section {
     border-radius: 8px;
     display: flex;
     gap: 6px;
-    flex-wrap: wrap;
+    flex-direction: column;
     margin-bottom: 20px;
+}
+
+.dugmeler{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
 }
 
 main {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 12px;
+}
+
+.arama-kutusu label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.arama-kutusu input{
+    background-color: var(--kart);
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--kenar);
+    border-radius: 4px;
+    font-size: 1rem;
 }
 
 footer {
@@ -150,8 +171,6 @@ footer a{
     color: var(--sari);
     text-decoration: none;
 }
-
-
 
 button, .dugme {
     background-color: var(--sari);
