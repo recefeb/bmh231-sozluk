@@ -49,6 +49,18 @@ main {
     gap: 12px;
 }
 
+button{
+    background-color: var(--kagit);
+    border: 1px solid var(--murekkep);
+    border-radius: 4px;
+    padding: 6px 10px;  
+}
+
+button:hover{
+    background-color: var(--sari);
+    cursor: pointer;
+}
+
 @media (max-width: 480px){
     body{
         padding: 10px;
