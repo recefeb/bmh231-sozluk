@@ -167,6 +167,12 @@ footer {
     margin-top: 20px;
 }
 
+.alt-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 footer a{
     color: var(--sari);
     text-decoration: none;
