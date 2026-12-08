@@ -118,5 +118,53 @@
         "hafta": 9,
         "tanim": "React, arayüzleri component denen küçük parçalara bölerek yazmamızı sağlayan bir JavaScript kütüphanesidir. Tüm proje mimarisini dayatan Angular gibi tam kapsamlı framework'lerin aksine sadece ekranda görünen kısma odaklanır; sayfa yönlendirme gibi işleri dışarıdan seçtiğimiz kütüphanelere bırakır.",
         "ornek": "E-ticaret sitesinde tek bir ürün kartı bileşeni yazıp bunu yüzlerce farklı ürün için sadece verisini değiştirerek tekrar kullanmak."
+    },
+    {
+        "id": 16,
+        "terim": "CSR",
+        "ingilizce": "Client-Side Rendering",
+        "hafta": 10,
+        "tanim": "CSR, bir web sayfasının içeriğinin ve arayüzünün sunucu yerine kullanıcının tarayıcısında JavaScript ile oluşturulmasıdır. Kullanıcı sayfayı istediğinde sunucu boş ya da çok az içerikli bir HTML iskeleti ve JavaScript dosyalarını gönderir. Tarayıcı JavaScript'i indirip çalıştırır, gerekirse fetch ile veri çeker ve sayfanın son halini kendisi oluşturur. İlk yüklenmeden sonra geçişler akıcıdır, etkileşim yüksektir ve sunucunun yükü azalır; bu yüzden dinamik siteler için uygundur. Ancak ilk açılışta JavaScript kodu indiği için boş ekran ya da yükleme göstergesi görülebilir. Ayrıca içerik sonradan oluştuğu için arama motorları (SEO açısından) sayfayı okumakta zorlanabilir ve site Google aramalarında alt sıralarda çıkabilir.",
+        "ornek": "Gmail'de e-postalar arasında geçiş yaparken sayfa yenilenmediği için Gmail bir CSR örneğidir."
+    },
+    {
+        "id": 17,
+        "terim": "Render",
+        "ingilizce": "Render",
+        "hafta": 10,
+        "tanim": "Render, bir sayfanın HTML'inin üretilmesidir. Veri ve şablon birleştirilir ve kullanıcının göreceği HTML'e dönüştürülür.",
+        "ornek": "E-ticaret sitelerinde her ürünün sayfası aynı şablonla gelir. Site, bu şablonu her ürünün farklı fiyatı, özellikleri gibi verileriyle birleştirip karşımıza koyar."
+    },
+    {
+        "id": 18,
+        "terim": "SSR",
+        "ingilizce": "Server-Side Rendering",
+        "hafta": 10,
+        "tanim": "SSR, web sayfasının içeriğinin CSR'den farklı olarak kullanıcının tarayıcısı yerine doğrudan web sunucusunda oluşturulup tarayıcıya hazır bir HTML olarak gönderilmesidir. Tarayıcı sunucuya sayfa isteğini gönderir. Sunucu gerekli verileri veri tabanından çeker, sayfayı kendi içinde oluşturur ve tam dolu, render edilmiş bir HTML dosyası hazırlar. Tarayıcı gelen bu hazır HTML'i anında ekranda gösterir. Ardından etkileşimler için JavaScript dosyalarını yükler.",
+        "ornek": "Next.js ve Nuxt.js gibi framework'ler ile PHP ve ASP.NET gibi geleneksel teknolojiler SSR kullanır. Haber siteleri ve e-ticaret ürün sayfaları SSR'ye örnektir."
+    },
+    {
+        "id": 19,
+        "terim": "SSG",
+        "ingilizce": "Static Site Generation",
+        "hafta": 10,
+        "tanim": "SSG, web sayfalarının kullanıcı siteye girmeden çok önce, proje hazırlanırken bir kez oluşturulmasıdır. Sayfalar sabit bir HTML dosyası olarak üretilir ve sunucuda saklanır. Geliştirici projeyi yayına almadan önce derler. Sistem bu aşamada verileri çeker ve tüm sayfaları önceden saf HTML dosyalarına dönüştürür. Sonra kullanıcı siteye girdiğinde sunucu sayfa üretmek için herhangi bir işlem yapmaz, önceden hazırlanmış HTML dosyasını doğrudan kullanıcıya gönderir.",
+        "ornek": "Next.js ve Astro ile yapılan dokümantasyon, blog ve tanıtım siteleri SSG örnekleridir."
+    },
+    {
+        "id": 20,
+        "terim": "Meta-framework",
+        "ingilizce": "Meta-Framework",
+        "hafta": 10,
+        "tanim": "Meta-framework, React ve Vue gibi kullanıcı arayüzü kütüphanelerinin üzerine inşa edilen ve yönlendirme, sunucu taraflı işleme, veri çekme gibi eksik özellikleri hazır olarak içinde bulunduran kapsamlı bir çatıdır. Arayüz kütüphaneleri sadece ekranda bileşenleri çizmeyi bilir, sayfa geçişlerini ya da sunucuda çalışmayı bilmez. Meta-framework bu temel kütüphaneyi alıp etrafına klasör tabanlı sayfa yönlendirme, API rotaları ve optimizasyon araçları ekler. Bu sayede geliştirici aynı proje için sayfa bazında CSR, SSR ve SSG yöntemlerini kolayca kullanabilir.",
+        "ornek": "Next.js, React'in üzerine kurulmuş en popüler meta-framework'tür. Vue için Nuxt, Svelte için SvelteKit aynı görevi görür."
+    },
+    {
+        "id": 21,
+        "terim": "ISR",
+        "ingilizce": "Incremental Static Regeneration",
+        "hafta": 10,
+        "tanim": "ISR, SSG ile oluşturulmuş sayfaların tüm projeyi baştan derlemeye gerek kalmadan belirli aralıklarla arka planda güncellenmesini sağlayan hibrit bir yöntemdir. Sayfa ilk başta SSG gibi derleme aşamasında sabit bir HTML olarak oluşturulur ve kullanıcıya anında sunulur. Geliştirici sayfa için bir geçerlilik süresi tanımlar, örneğin 20 saniye. Bu süre dolduktan sonra siteye giren ilk kullanıcıya yine eski sayfa hızlıca gösterilir. Sunucu arka planda sayfayı yeni veriyle tekrar oluşturur ve ön belleğini günceller.",
+        "ornek": "Binlerce ürünü olan bir e-ticaret sitesi ya da haber siteleri ISR için iyi örneklerdir. Ürün fiyatı değişirse tüm siteyi yeniden derlemek yerine sadece o ürünün sayfası güncellenir."
     }
 ]
