@@ -166,5 +166,37 @@
         "hafta": 10,
         "tanim": "ISR, SSG ile oluşturulmuş sayfaların tüm projeyi baştan derlemeye gerek kalmadan belirli aralıklarla arka planda güncellenmesini sağlayan hibrit bir yöntemdir. Sayfa ilk başta SSG gibi derleme aşamasında sabit bir HTML olarak oluşturulur ve kullanıcıya anında sunulur. Geliştirici sayfa için bir geçerlilik süresi tanımlar, örneğin 20 saniye. Bu süre dolduktan sonra siteye giren ilk kullanıcıya yine eski sayfa hızlıca gösterilir. Sunucu arka planda sayfayı yeni veriyle tekrar oluşturur ve ön belleğini günceller.",
         "ornek": "Binlerce ürünü olan bir e-ticaret sitesi ya da haber siteleri ISR için iyi örneklerdir. Ürün fiyatı değişirse tüm siteyi yeniden derlemek yerine sadece o ürünün sayfası güncellenir."
+    },
+    {
+        "id": 22,
+        "terim": "Backend",
+        "ingilizce": "Backend",
+        "hafta": 11,
+        "tanim": "Backend, bir web tabanlı uygulamanın (yazılım ürününün) sunucu tarafıdır. Frontend uygulamanın ön tarafıysa backend arka tarafıdır. HTML veya JSON üretir, veriyi saklar, kullanıcıyı tanır (kullanıcı doğrulaması yapar). Kullanıcının görmediği, arka planda çalışan sunucu tarafıdır.",
+        "ornek": "Bir yemek siparişi uygulamasında kullanıcı 'Sipariş ver' düğmesine basar. İstek sunucuya gider, ara işlemler gerçekleşir ve sunucudan bir cevap gelir. Restorana siparişin bilgisi düşer. Bu sürecin neredeyse tamamı backend tarafına aittir."
+    },
+    {
+        "id": 23,
+        "terim": "Ara katman",
+        "ingilizce": "Middleware",
+        "hafta": 11,
+        "tanim": "Ara katman (middleware), her istekte asıl işlemden önce ve sonra çalışan ortak adımların bütünüdür. Oturum denetimi, loglama ve sıkıştırma gibi işlemler buna örnektir.",
+        "ornek": "Bir yemek uygulamasında kullanıcı 'Sipariş ver' düğmesine bastığında, sipariş işlenmeden önce kullanıcının vermek istediği siparişin logu tutulur, yani bilgisi kaydedilir."
+    },
+    {
+        "id": 24,
+        "terim": "ORM (nesne-ilişki eşleme)",
+        "ingilizce": "Object-Relational Mapping",
+        "hafta": 11,
+        "tanim": "ORM, veritabanındaki tabloları ve verileri SQL sorgusu yazmaya gerek kalmadan, kullandığımız programlama dilinin nesneleri üzerinden yönetmemizi sağlayan bir köprüdür. Tablolar sınıflara, satırlar nesnelere, sütunlar özelliklere (property) karşılık gelir.",
+        "ornek": "Veritabanındaki user tablosu kod tarafında User sınıfına karşılık gelir. Tablodaki her kullanıcı kaydı User sınıfından üretilmiş bir nesnedir ve tablodaki email sütunu nesnenin user.email özelliğine dönüşür."
+    },
+    {
+        "id": 25,
+        "terim": "MVC",
+        "ingilizce": "Model-View-Controller",
+        "hafta": 11,
+        "tanim": "MVC, uygulamayı üç katmana ayıran bir mimari düzendir. Model, veri ve iş mantığı katmanıdır. Veritabanıyla iletişim kurar (genellikle ORM kullanarak), verileri okur, ekler, günceller, siler ve iş kurallarıyla verinin doğruluğunu kontrol eder. View (görünüm), kullanıcının ekranda gördüğü arayüzdür ve kendisine verilen veriyi ekrana basar. Controller (kontrolcü), kullanıcının isteklerini karşılayan ve Model ile View arasındaki iletişimi yöneten trafik polisidir.",
+        "ornek": "Kullanıcı web sitesinde /profil adresine tıklar ve istek Controller'a gider. Controller kullanıcının bilgilerini almak için Model'e haber verir. Model ORM aracılığıyla veritabanından kullanıcıyı bulup Controller'a geri verir. Controller veriyi View'a gönderir. View veriyi HTML şablonuna yerleştirir ve kullanıcının ekranında gösterir."
     }
 ]
