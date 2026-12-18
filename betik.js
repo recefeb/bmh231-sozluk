@@ -18,20 +18,58 @@ async function kavramlariGetir() {
 
 kavramlariGetir();
 
-function kartlariCiz(liste){
-    const kutu= document.querySelector("#kavramlar");
-    kutu.textContent="";
+function kartlariCiz(liste) {
+    const kutu = document.querySelector("#kavramlar");
+    kutu.textContent = "";
 
-    for(const kavram of liste){
+    for (const kavram of liste) {
         const kart = document.createElement("article");
-        const baslik= document.createElement("h2");
-        const yazi = document.createElement("p");
 
+        const baslik = document.createElement("h2");
         baslik.textContent = kavram.terim;
-        yazi.textContent= kavram.tanim;
+
+        const yazi = document.createElement("p");
+        yazi.className = "tanim";
+        yazi.textContent = kavram.tanim;
+
+        const ingilizce = document.createElement("p");
+        ingilizce.className = "ingilizce";
+        ingilizce.textContent = kavram.ingilizce;
+
+        const ust = document.createElement("div");
+        ust.className = "kart-ust";
+
+        const numara = document.createElement("span");
+        numara.textContent = "#" + kavram.id;
+        numara.className = "numara";
+
+        const hafta = document.createElement("span");
+        hafta.textContent = kavram.hafta + ". hafta";
+        hafta.className = "hafta";
+
+        const ornek = document.createElement("div");
+        ornek.className = "ornek";
+
+        const etiket = document.createElement("span");
+        etiket.textContent = "ÖRNEK";
+        etiket.className = "etiket";
+
+        const kod = document.createElement("code");
+        kod.textContent = kavram.ornek;
+
+        kart.appendChild(ust);
+        ust.appendChild(numara);
+        ust.appendChild(hafta);
 
         kart.appendChild(baslik);
+        kart.appendChild(ingilizce);
         kart.appendChild(yazi);
+
+        kart.appendChild(ornek);
+        ornek.appendChild(etiket);
+        ornek.appendChild(kod);
+        
         kutu.appendChild(kart);
+
     }
 }
