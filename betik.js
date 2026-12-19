@@ -68,8 +68,17 @@ function kartlariCiz(liste) {
         kart.appendChild(ornek);
         ornek.appendChild(etiket);
         ornek.appendChild(kod);
-        
+
         kutu.appendChild(kart);
 
     }
 }
+
+const aramaKutusu = document.querySelector("#kavram-ara");
+aramaKutusu.addEventListener("input", function () {
+    const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
+    const sonuc = kavramlar.filter(function (kavram){
+        return kavram.terim.toLocaleLowerCase("tr").includes(aranan);
+    });
+    kartlariCiz(sonuc);
+});
