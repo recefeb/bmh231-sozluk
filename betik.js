@@ -84,7 +84,7 @@ function kartlariCiz(liste) {
 
 function kavramlariSuz(){
     const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
-    
+
     const sonuc = kavramlar.filter(function (kavram) {
         const aramaUygun = kavram.terim.toLocaleLowerCase("tr").includes(aranan)
         || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
@@ -103,6 +103,10 @@ aramaKutusu.addEventListener("input", function () {
 const haftaDugmeleri = document.querySelectorAll(".dugmeler button");
 for(const dugme of haftaDugmeleri){
     dugme.addEventListener("click", function(){
+        for(const d of haftaDugmeleri){
+            d.classList.remove("secili");
+        }
+        dugme.classList.add("secili");
         seciliHafta=dugme.dataset.hafta;
         kavramlariSuz();
     });
