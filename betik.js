@@ -84,9 +84,13 @@ function kartlariCiz(liste) {
 
 function kavramlariSuz(){
     const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
+    
     const sonuc = kavramlar.filter(function (kavram) {
-        return kavram.terim.toLocaleLowerCase("tr").includes(aranan)
-            || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+        const aramaUygun = kavram.terim.toLocaleLowerCase("tr").includes(aranan)
+        || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+
+        const haftaUygun= seciliHafta === "hepsi" || kavram.hafta === Number(seciliHafta);
+        return aramaUygun && haftaUygun;
     });
     kartlariCiz(sonuc);
 }
