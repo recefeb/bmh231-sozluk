@@ -78,7 +78,8 @@ const aramaKutusu = document.querySelector("#kavram-ara");
 aramaKutusu.addEventListener("input", function () {
     const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
     const sonuc = kavramlar.filter(function (kavram){
-        return kavram.terim.toLocaleLowerCase("tr").includes(aranan);
+        return kavram.terim.toLocaleLowerCase("tr").includes(aranan)
+        || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
     });
     kartlariCiz(sonuc);
 });
