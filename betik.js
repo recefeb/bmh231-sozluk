@@ -74,14 +74,19 @@ function kartlariCiz(liste) {
     }
     const sayac = document.querySelector("#sayac");
     sayac.textContent = liste.length + " kavram gösteriliyor";
+    if (liste.length === 0) {
+        durum.textContent = "Aramanıza uygun kavram yok.";
+    } else {
+        durum.textContent = "";
+    }
 }
 
 const aramaKutusu = document.querySelector("#kavram-ara");
 aramaKutusu.addEventListener("input", function () {
     const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
-    const sonuc = kavramlar.filter(function (kavram){
+    const sonuc = kavramlar.filter(function (kavram) {
         return kavram.terim.toLocaleLowerCase("tr").includes(aranan)
-        || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+            || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
     });
     kartlariCiz(sonuc);
 });
