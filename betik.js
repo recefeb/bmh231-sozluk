@@ -1,4 +1,5 @@
 let kavramlar;
+let seciliHafta = "hepsi";
 const durum = document.querySelector("#durum");
 
 async function kavramlariGetir() {
@@ -81,12 +82,25 @@ function kartlariCiz(liste) {
     }
 }
 
-const aramaKutusu = document.querySelector("#kavram-ara");
-aramaKutusu.addEventListener("input", function () {
+function kavramlariSuz(){
     const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
     const sonuc = kavramlar.filter(function (kavram) {
         return kavram.terim.toLocaleLowerCase("tr").includes(aranan)
             || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
     });
     kartlariCiz(sonuc);
+}
+
+const aramaKutusu = document.querySelector("#kavram-ara");
+aramaKutusu.addEventListener("input", function () {
+    kavramlariSuz();
 });
+
+const haftaDugmeleri = document.querySelectorAll(".dugmeler button");
+for(const dugme of haftaDugmeleri){
+    dugme.addEventListener("click", function(){
+        seciliHafta=dugme.dataset.hafta;
+        kavramlariSuz();
+    });
+}
+
