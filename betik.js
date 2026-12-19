@@ -72,6 +72,8 @@ function kartlariCiz(liste) {
         kutu.appendChild(kart);
 
     }
+    const sayac = document.querySelector("#sayac");
+    sayac.textContent = liste.length + " kavram gösteriliyor";
 }
 
 const aramaKutusu = document.querySelector("#kavram-ara");
