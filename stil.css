@@ -206,6 +206,11 @@ button:hover , .dugme:hover{
     cursor: pointer;
 }
 
+.dugmeler button.secili {
+    background-color: var(--murekkep);
+    color: var(--kagit);
+}
+
 .dugme{
     color: inherit;
     text-decoration: none;
