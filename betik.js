@@ -59,9 +59,10 @@ function kartlariCiz(liste) {
         kod.textContent = kavram.ornek;
 
         const gizleDugmesi = document.createElement("button");
-        gizleDugmesi.textContent = "Örneği gizle";
+        gizleDugmesi.textContent = "Örneği Gizle";
         gizleDugmesi.addEventListener("click", function () {
-            ornek.classList.toggle("gizli");
+           const gizlendi = ornek.classList.toggle("gizli");
+           gizleDugmesi.textContent = gizlendi ? "Örneği Göster" : "Örneği Gizle";
         });
 
         kart.appendChild(ust);
