@@ -50,6 +50,7 @@ function kartlariCiz(liste) {
 
         const ornek = document.createElement("div");
         ornek.className = "ornek";
+        ornek.classList.add("gizli");
 
         const etiket = document.createElement("span");
         etiket.textContent = "ÖRNEK";
@@ -59,7 +60,7 @@ function kartlariCiz(liste) {
         kod.textContent = kavram.ornek;
 
         const gizleDugmesi = document.createElement("button");
-        gizleDugmesi.textContent = "Örneği Gizle";
+        gizleDugmesi.textContent = "Örneği Göster";
         gizleDugmesi.addEventListener("click", function () {
            const gizlendi = ornek.classList.toggle("gizli");
            gizleDugmesi.textContent = gizlendi ? "Örneği Göster" : "Örneği Gizle";
