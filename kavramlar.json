@@ -198,5 +198,45 @@
         "hafta": 11,
         "tanim": "MVC, uygulamayı üç katmana ayıran bir mimari düzendir. Model, veri ve iş mantığı katmanıdır. Veritabanıyla iletişim kurar (genellikle ORM kullanarak), verileri okur, ekler, günceller, siler ve iş kurallarıyla verinin doğruluğunu kontrol eder. View (görünüm), kullanıcının ekranda gördüğü arayüzdür ve kendisine verilen veriyi ekrana basar. Controller (kontrolcü), kullanıcının isteklerini karşılayan ve Model ile View arasındaki iletişimi yöneten trafik polisidir.",
         "ornek": "Kullanıcı web sitesinde /profil adresine tıklar ve istek Controller'a gider. Controller kullanıcının bilgilerini almak için Model'e haber verir. Model ORM aracılığıyla veritabanından kullanıcıyı bulup Controller'a geri verir. Controller veriyi View'a gönderir. View veriyi HTML şablonuna yerleştirir ve kullanıcının ekranında gösterir."
+    },
+    {
+        "id": 26,
+        "terim": "Veritabanı",
+        "ingilizce": "Database",
+        "hafta": 12,
+        "tanim": "Veritabanı, bilgilere hızlıca ulaşmak, güncellemek, silmek veya güvenli şekilde saklamak için elektronik ortamlarda düzenli bir biçimde tutulan veri koleksiyonuna denebilir.",
+        "ornek": "Örnek olarak da bir bankanın müşteri veya hesap sistemini örnek gösterebilirim."
+    },
+    {
+        "id": 27,
+        "terim": "VTYS",
+        "ingilizce": "Database Management System (DBMS)",
+        "hafta": 12,
+        "tanim": "VTYS, kullanıcılar ile veritabanı arasında köprü kurarak verilerin tanımlanmasını, saklanmasını, sorgulanmasını ve güvenli şekilde yönetilmesini sağlayan yazılıma denir.",
+        "ornek": "Örnek olarak da bir kütüphanedeki kitap kayıtları veritabanı ise kütüphane görevlisinin kitap aramak, ödünç vermek veya yeni bir kitap eklemek için kullandığı bilgisayar programına veritabanı yönetim sistemi denir."
+    },
+    {
+        "id": 28,
+        "terim": "SQL",
+        "ingilizce": "Structured Query Language",
+        "hafta": 12,
+        "tanim": "SQL, ilişkisel veritabanlarındaki verilere erişmek, yeni kayıt eklemek, verileri güncellemek veya silmek için kullanılan standart bir sorgu dilidir.",
+        "ornek": "Bir mağazanın veritabanında Ankara'daki müşterilerin isimlerini getir demek için kullanılan SQL sorgusu: SELECT isim FROM müşteriler WHERE şehir = 'Ankara';"
+    },
+    {
+        "id": 29,
+        "terim": "NoSQL",
+        "ingilizce": "Not Only SQL",
+        "hafta": 12,
+        "tanim": "Verileri klasik tablo yapısı yerine, yani satır sütun yapısı yerine, anahtar-değer veya grafik gibi esnek modellerde saklayan ve yüksek ölçeklenebilirlik sunan veritabanı yaklaşımına NoSQL yaklaşımı denir.",
+        "ornek": "Bir e-ticaret sitesinde ürünün farklı özelliklerini sabit sütunlara zorlamadan tek bir JSON belgesi olarak saklamak, NoSQL mantığına dayanır."
+    },
+    {
+        "id": 30,
+        "terim": "CRUD",
+        "ingilizce": "Create, Read, Update, Delete",
+        "hafta": 12,
+        "tanim": "CRUD, kalıcı veri depolama sistemlerinde yapılan en temel 4 işlemi içerir. Create (oluşturma), Read (okuma), Update (güncelleme) ve Delete (silme) ifadelerinin kısaltmalarıdır.",
+        "ornek": "Bir sosyal medya uygulamasındaki gönderi süreci tam bir CRUD döngüsü olarak ele alınabilir. Create: yeni bir fotoğraf paylaşmak. Read: ana sayfadaki paylaşılan fotoğrafları görüntülemek. Update: paylaşılan fotoğrafın açıklamasını düzenlemek. Delete: paylaşılan fotoğrafı hesaptan kaldırmak."
     }
 ]
