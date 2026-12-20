@@ -58,6 +58,12 @@ function kartlariCiz(liste) {
         const kod = document.createElement("code");
         kod.textContent = kavram.ornek;
 
+        const gizleDugmesi = document.createElement("button");
+        gizleDugmesi.textContent = "Örneği gizle";
+        gizleDugmesi.addEventListener("click", function () {
+            ornek.classList.toggle("gizli");
+        });
+
         kart.appendChild(ust);
         ust.appendChild(numara);
         ust.appendChild(hafta);
@@ -66,6 +72,7 @@ function kartlariCiz(liste) {
         kart.appendChild(ingilizce);
         kart.appendChild(yazi);
 
+        kart.appendChild(gizleDugmesi);
         kart.appendChild(ornek);
         ornek.appendChild(etiket);
         ornek.appendChild(kod);
@@ -82,14 +89,14 @@ function kartlariCiz(liste) {
     }
 }
 
-function kavramlariSuz(){
+function kavramlariSuz() {
     const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
 
     const sonuc = kavramlar.filter(function (kavram) {
         const aramaUygun = kavram.terim.toLocaleLowerCase("tr").includes(aranan)
-        || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+            || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
 
-        const haftaUygun= seciliHafta === "hepsi" || kavram.hafta === Number(seciliHafta);
+        const haftaUygun = seciliHafta === "hepsi" || kavram.hafta === Number(seciliHafta);
         return aramaUygun && haftaUygun;
     });
     kartlariCiz(sonuc);
@@ -101,14 +108,13 @@ aramaKutusu.addEventListener("input", function () {
 });
 
 const haftaDugmeleri = document.querySelectorAll(".dugmeler button");
-for(const dugme of haftaDugmeleri){
-    dugme.addEventListener("click", function(){
-        for(const d of haftaDugmeleri){
+for (const dugme of haftaDugmeleri) {
+    dugme.addEventListener("click", function () {
+        for (const d of haftaDugmeleri) {
             d.classList.remove("secili");
         }
         dugme.classList.add("secili");
-        seciliHafta=dugme.dataset.hafta;
+        seciliHafta = dugme.dataset.hafta;
         kavramlariSuz();
     });
 }
-

@@ -225,6 +225,10 @@ button:hover , .dugme:hover{
     display: flex;
 }
 
+.gizli{
+    display: none;
+}
+
 @media (max-width: 480px) {
     body {
         padding: 10px;
